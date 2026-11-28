@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <polygon fill="#e60012" stroke="#0a0a0a" stroke-width="3" stroke-linejoin="miter"
+    points="32,2 37,14 48,5 47,18 61,16 52,27 63,34 50,38 57,50 44,48 43,61 34,52 26,62 23,49 11,55 15,43 2,38 13,31 4,20 17,20 14,7 26,14"/>
+  <g transform="rotate(-8 32 32)">
+    <path fill="#ffffff" stroke="#0a0a0a" stroke-width="2.5" fill-rule="evenodd"
+      d="M21 18 H33 Q45 18 45 32 Q45 46 33 46 H21 Z M28 25 H32 Q38 25 38 32 Q38 39 32 39 H28 Z"/>
+  </g>
+</svg>
